@@ -30,7 +30,7 @@ Progress saves at shrines (in the browser's local storage).
 
 ```
 emberwick/
-├── index.html              Entry point; loads the stylesheet and scripts in order
+├── index.html              Entry pt loads the stylesheet and scripts in order
 ├── css/style.css           Page and canvas styling
 ├── src/
 │   ├── core/config.js      Screen and tile sizes, canvas setup, storage, math helpers
